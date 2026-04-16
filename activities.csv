@@ -1,0 +1,6 @@
+activity_id,activity_type,location,available_from,available_to,price,slots_available
+A301,Beach Visit,Cherai Beach,2026-05-01,2026-05-10,500,30
+A302,Trekking,Munnar,2026-05-01,2026-05-10,1200,15
+A303,Backwater Tour,Alleppey,2026-05-01,2026-05-10,2000,20
+A304,Fort Visit,Fort Kochi,2026-05-01,2026-05-10,300,25
+A305,Ayurveda Spa,Kochi,2026-05-01,2026-05-10,2500,10

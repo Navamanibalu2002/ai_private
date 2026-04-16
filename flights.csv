@@ -1,0 +1,11 @@
+flight_id,origin,destination,departure_time,arrival_time,date,price,airline
+F101,Delhi,Kochi,08:00,11:00,2026-05-01,6500,IndiGo
+F102,Mumbai,Kochi,09:30,12:30,2026-05-01,7000,Air India
+F103,Bangalore,Kochi,07:45,10:45,2026-05-01,6200,SpiceJet
+F104,Chennai,Kochi,13:00,15:30,2026-05-01,6800,GoAir
+F105,Hyderabad,Kochi,15:00,18:00,2026-05-01,7100,Vistara
+F106,Delhi,Kochi,08:00,11:00,2026-05-02,6700,IndiGo
+F107,Mumbai,Kochi,09:30,12:30,2026-05-02,7200,Air India
+F108,Bangalore,Kochi,07:45,10:45,2026-05-02,6400,SpiceJet
+F109,Chennai,Kochi,13:00,15:30,2026-05-02,6900,GoAir
+F110,Hyderabad,Kochi,15:00,18:00,2026-05-02,7300,Vistara

@@ -1,0 +1,6 @@
+hotel_id,hotel_name,location,available_from,available_to,price_per_night,rooms_available,star_rating
+H201,Grand Kochi,Kochi,2026-05-01,2026-05-10,3500,10,4
+H202,Seaside Inn,Kochi,2026-05-01,2026-05-10,2800,8,3
+H203,Backwater Resort,Kochi,2026-05-01,2026-05-10,5000,5,5
+H204,City Comfort,Kochi,2026-05-01,2026-05-10,3200,12,3
+H205,Beach View,Kochi,2026-05-01,2026-05-10,4200,7,4
